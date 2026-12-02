@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Góc ôn tập</title>
+  <meta name="description" content="Các web ôn tập trắc nghiệm.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect x='6' y='10' width='50' height='48' rx='12' fill='%23151317'/%3E%3Crect x='6' y='4' width='50' height='48' rx='12' fill='%23ffe14a' stroke='%23151317' stroke-width='4'/%3E%3Cpath d='M19 28l9 9 17-17' fill='none' stroke='%23151317' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@500;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root { --paper: #fbf5ea; --card: #fff; --text: #151317; --muted: #6b6470; --ink: #151317; color-scheme: light; }
+    @media (prefers-color-scheme: dark) {
+      :root { --paper: #17151c; --card: #24212b; --text: #f4eff8; --muted: #a59eab; --ink: #000; color-scheme: dark; }
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; min-height: 100dvh; background: var(--paper); color: var(--text); font-family: "Be Vietnam Pro", system-ui, sans-serif; -webkit-tap-highlight-color: transparent; }
+    main { max-width: 600px; margin: 0 auto; padding: 28px 16px calc(32px + env(safe-area-inset-bottom)); }
+    h1 { margin: 0 0 4px; font-size: 1.6rem; font-weight: 800; letter-spacing: -.02em; }
+    .sub { margin: 0 0 22px; color: var(--muted); }
+    .list { display: grid; gap: 14px; }
+    a.item {
+      display: grid; grid-template-columns: 56px 1fr 22px; gap: 14px; align-items: center; padding: 14px;
+      color: inherit; text-decoration: none; background: var(--card); border: 2.5px solid var(--ink); border-radius: 18px;
+      box-shadow: 0 4px 0 var(--ink); transition: transform .08s, box-shadow .08s;
+    }
+    a.item:active { transform: translateY(3px); box-shadow: 0 1px 0 var(--ink); }
+    a.item:focus-visible { outline: 3px solid #2b50e0; outline-offset: 3px; }
+    .badge { width: 56px; height: 56px; border-radius: 14px; display: grid; place-items: center; font-weight: 800; font-size: 1.1rem; color: #151317; border: 2px solid var(--ink); }
+    .t { display: block; font-weight: 800; font-size: 1.04rem; line-height: 1.3; }
+    .d { display: block; color: var(--muted); font-size: .86rem; margin-top: 2px; line-height: 1.35; }
+    svg { width: 22px; height: 22px; color: var(--muted); }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Góc ôn tập</h1>
+    <p class="sub">Chọn một bộ đề để bắt đầu luyện.</p>
+    <div class="list">
+      <a class="item" href="Unit4-PracticeTest4/">
+        <span class="badge" style="background:#8fa6ff">EN</span>
+        <span><span class="t">Unit 4 · Practice Test 4</span><span class="d">Tiếng Anh 11 · ASEAN and Viet Nam · 26 câu, có giải thích</span></span>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"/></svg>
+      </a>
+      <a class="item" href="https://phuctqt123.github.io/CNXHKH/">
+        <span class="badge" style="background:#ff58a8">XH</span>
+        <span><span class="t">Ôn trắc nghiệm CNXHKH</span><span class="d">Chủ nghĩa xã hội khoa học · 200 câu, 7 chương</span></span>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"/></svg>
+      </a>
+    </div>
+  </main>
+</body>
+</html>
